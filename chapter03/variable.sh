@@ -19,4 +19,4 @@ my_test
 export hello_world="my bash script"
 
 # 자식 스크립트 파일을 호출하여 실행하고 싶다면 아래와 같이 스크립트 파일 경로를 쓴다.
-./export-mytest.sh
+bash "$(dirname -- "${BASH_SOURCE[0]}")/export-mytest.sh"

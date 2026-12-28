@@ -50,21 +50,19 @@
 python3 chapter02/lib-path.py
 python3 chapter02/run-module.py.py https://www.raspberrypi.org
 
-# 3장: 셸 스크립트 예제 (variable.sh 는 같은 폴더의 ./export-mytest.sh 를 호출)
-cd chapter03
-bash hello.sh
-bash variable.sh
-bash for_test.sh
+# 3장: 셸 스크립트 예제 (variable.sh 는 자신의 폴더에 있는 export-mytest.sh 를 호출)
+bash chapter03/hello.sh
+bash chapter03/variable.sh
+bash chapter03/for_test.sh
 
 # 5장: 미소 인식 (haarcascade XML 파일이 있는 폴더에서 실행, ESC/q 로 종료)
-cd chapter05/smile_detection
-python3 smile_detection.py
+(cd chapter05/smile_detection && python3 smile_detection.py)
 
 # 6장: Google Assistant + LED (OAuth2 인증 정보 파일 경로 지정)
 python3 chapter06/6-1/main.py/main.py --credentials ~/.config/google-oauthlib-tool/credentials.json
 ```
 
-`chapter03/if_test.sh`는 책 본문처럼 일부가 생략(`# . . . 아래 생략 . . .`)된 문법 설명용 조각이라 그대로 실행되지 않는다.
+`chapter03/if_test.sh`는 책 본문의 생략 부분을 채운 실행 가능한 조건문 예제이다.
 
 ## 설정
 
@@ -79,6 +77,6 @@ python3 chapter06/6-1/main.py/main.py --credentials ~/.config/google-oauthlib-to
 
 ```bash
 python3 -m py_compile chapter02/*.py chapter05/smile_detection/*.py
-bash -n chapter03/hello.sh
+for script in chapter03/*.sh; do bash -n "$script" || exit 1; done
 php -l chapter05/temperature_display.php
 ```

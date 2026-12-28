@@ -19,8 +19,13 @@ declare -a array_variable
 # 또는 export export_variable="hello bash" 문법과 동일한 효과를 발휘한다. 
 declare -x export_variable="hello bash"
 
+# 출력할 예제 함수를 정의한다.
+my_test() {
+    echo "hello bash"
+}
+
 # 현재 스크립트의 전체 함수 출력하고 싶을 때 사용하는 명령이다. 
 declare -f
 
 # 현재 스크립트에서 지정한 함수만 출력하고 싶을 때 사용하는 명령이다. 
-declare -f 함수이름
+declare -f my_test
