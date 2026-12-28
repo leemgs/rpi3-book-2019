@@ -3,7 +3,7 @@
 // MySQL 데이타베이스 계정 정보를 입력한다.
 $mysql_host = 'localhost';
 $mysql_user = 'root';
-$mysql_password = '';
+$mysql_password = getenv('MYSQL_PASSWORD') ?: '';  // 비밀번호는 환경 변수 MYSQL_PASSWORD 로 지정
 $mysql_db = 'rpi';
 
 //  MySQL 데이터 베이스에 접속한다.

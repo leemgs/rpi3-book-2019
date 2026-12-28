@@ -1,7 +1,7 @@
 <?php
 $mysql_host = 'localhost';
 $mysql_user = 'root';
-$mysql_pass = '';
+$mysql_pass = getenv('MYSQL_PASSWORD') ?: '';  // 비밀번호는 환경 변수 MYSQL_PASSWORD 로 지정
 $mysql_db   = 'rpi';
 
 // MySQL 데이터베이스에 접속한다. 

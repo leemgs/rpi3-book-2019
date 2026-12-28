@@ -68,7 +68,7 @@ python3 chapter06/6-1/main.py/main.py --credentials ~/.config/google-oauthlib-to
 
 ## 설정
 
-- `chapter05/temperature_save.php`, `temperature_display.php`: `$mysql_host`, `$mysql_user`, `$mysql_password`/`$mysql_pass`, `$mysql_db` 를 자신의 DB 계정에 맞게 수정한다.
+- `chapter05/temperature_save.php`, `temperature_display.php`: `$mysql_host`, `$mysql_user`, `$mysql_db` 를 자신의 DB 계정에 맞게 수정한다. DB 비밀번호는 파일에 쓰지 않고 웹 서버의 환경 변수 `MYSQL_PASSWORD`로 지정한다.
 - `chapter05/weather-station.php`: `$apiKey`(OpenWeatherMap API key), `$cityId` 를 입력한다.
 - `chapter06/6-3/Pet_detector.py`: 환경 변수 `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `MY_DIGITS`, `TWILIO_DIGITS` 를 사용한다.
 - `chapter06/asound.conf`: 마이크(`hw:1,0`)/스피커(card 0) ALSA 설정 예시.
