@@ -1,7 +1,7 @@
-﻿#!/user/bin/env bash
-echo “Hello bash world.”
-printf “Hello bash world.”
-printf “%s %s %s” Hello bash world.
+#!/usr/bin/env bash
+echo "Hello bash world."
+printf "Hello bash world."
+printf "%s %s %s" Hello bash world.
 
 # 아래는 변수를 읽기 전용 타입을 선언하는 예이다. 
 declare -r read_variable

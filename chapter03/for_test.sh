@@ -1,6 +1,6 @@
-﻿
+
 # 반복 문 for 문장을 이용하여 3개의 문자열을 출력하는 예제이다. 
-for string in "hello" "bash" "world"; do;
+for string in "hello" "bash" "world"; do
     echo ${string};
 done
 
@@ -8,7 +8,7 @@ done
 count1=0
 while [ ${count1} -le 3 ]; do
     echo ${count1}
-    count=$(( ${count1}+1 ))
+    count1=$(( ${count1}+1 ))
 done
 
 # $count2 변수의 값이 3보다 같거나 작을 때까지 계속 반복 수행한다. 

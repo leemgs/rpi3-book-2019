@@ -20,7 +20,7 @@ $exec = mysqli_stmt_execute($stmt);
 $result = mysqli_stmt_get_result($stmt);
 
 $str_mdh="";
-$str_atemper="";
+$str_temperature="";
 while ($row = mysqli_fetch_assoc($result)) {
   echo("[DEBUG] ".$row['time_ymd'].": ".$row['temperature']."<br>");
   $str_mdh .="'".$row['time_ymd']."',";
